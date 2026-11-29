@@ -1,0 +1,6 @@
+cell_id,utilisateurs_actifs,charge_prb_pct,sinr_db,rsrp_dbm,latence_ms,trafic_dl_mbps,debit_actuel_mbps,debit_predit_t15_mbps,niveau
+LUB_001,245,96,3,-113,145,28,4.2,4.635761183094992,Critique
+KOL_002,198,89,7,-105,110,21,8.5,10.407238326905187,À surveiller
+LIK_003,85,48,22,-80,42,5,38.0,39.7518816815473,Normal
+KIN_004,310,98,1,-118,185,35,2.8,1.6875132670619628,Critique
+GOM_005,125,65,15,-92,65,10,18.0,22.91799526485152,Normal
